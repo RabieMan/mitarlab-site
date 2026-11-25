@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MitarLab · מנגנים באוויר</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MitarLab">
+<meta property="og:title" content="MitarLab · מנגנים באוויר">
+<meta property="og:description" content="מיתר לאב: מנגנים באוויר מול המצלמה הקדמית – 11 כלים, מקאמים עם רבעי טונים, תחנת לופים והקלטת סרטון. בלי הרשמה ובלי איסוף מידע.">
+<meta property="og:url" content="https://rabieman.github.io/mitarlab-site/">
+<meta property="og:image" content="https://rabieman.github.io/mitarlab-site/img/og.jpg?v=1">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MitarLab · מנגנים באוויר">
+<meta property="og:locale" content="he_IL">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="ar_AR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MitarLab · מנגנים באוויר">
+<meta name="twitter:description" content="מיתר לאב: מנגנים באוויר מול המצלמה הקדמית – 11 כלים, מקאמים עם רבעי טונים, תחנת לופים והקלטת סרטון. בלי הרשמה ובלי איסוף מידע.">
+<meta name="twitter:image" content="https://rabieman.github.io/mitarlab-site/img/og.jpg?v=1">
+<meta name="description" content="מיתר לאב: מנגנים באוויר מול המצלמה הקדמית – 11 כלים, מקאמים עם רבעי טונים, תחנת לופים והקלטת סרטון. בלי הרשמה ובלי איסוף מידע. ميتار لاب: العزف في الهواء أمام الكاميرا – 11 آلة ومقامات ومحطة لوبات. MitarLab: play 11 instruments in the air with your phone's front camera.">
+<link rel="icon" href="img/favicon.png">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+:root{--bg:#0a0c0f;--card:#11161d;--line:#232c37;--tx:#e7edf3;--mut:#8b96a3;--acc:#38bdf8;--acc2:#7dd3fc}
+*{box-sizing:border-box}body{margin:0;font-family:Heebo,Cairo,"Segoe UI",system-ui,sans-serif;background:radial-gradient(1200px 600px at 50% -10%,#123049 0,var(--bg) 60%);color:var(--tx);line-height:1.6}
+.wrap{max-width:1040px;margin:0 auto;padding:28px 18px 60px}
+header{display:flex;align-items:center;gap:12px}header img{width:48px;height:48px;border-radius:12px}header b{font-size:24px}header b i{font-style:normal;color:var(--acc)}
+a{color:#9ccbff}
+.hero{text-align:center;margin:40px 0 26px}.hero h1{font-size:clamp(28px,6vw,46px);margin:0 0 10px}.hero p{color:#c9d2dc;font-size:17px;max-width:720px;margin:0 auto}
+.badge{display:inline-block;margin-top:16px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 14px;color:var(--mut);font-size:14px}
+.shots{display:grid;grid-template-columns:repeat(4,minmax(0,220px));justify-content:center;gap:14px;padding:10px 0 18px}.shots img{width:100%;height:auto;display:block;border-radius:16px;border:1px solid var(--line)}@media(max-width:720px){.shots{grid-template-columns:repeat(2,1fr);gap:10px}}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:20px}
+.f{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}.f b{display:block;font-size:16px;margin-bottom:4px}.f span{font-size:24px}.f p{margin:0;color:#c3ccd6;font-size:14px}
+.note{color:var(--mut);font-size:13px;margin-top:30px}
+footer{border-top:1px solid var(--line);margin-top:40px;padding-top:16px;color:var(--mut);font-size:13px;display:flex;gap:16px;flex-wrap:wrap;align-items:center}footer .by{display:flex;align-items:center;gap:10px;color:#dfe6ee;font-weight:600}footer .by img{width:40px;height:40px;border-radius:50%}
+.lang{margin-inline-start:auto;display:flex;gap:4px;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:3px}
+.lang button{background:none;border:0;color:var(--mut);font:inherit;font-size:14px;font-weight:700;padding:6px 12px;border-radius:18px;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--acc);color:#04121c}
+@media (max-width:480px){header{gap:8px}header img{width:40px;height:40px}header b{font-size:20px}.lang button{padding:5px 8px;font-size:12.5px}}
+html[lang="he"] [data-l]:not([data-l="he"]),html[lang="en"] [data-l]:not([data-l="en"]),html[lang="ar"] [data-l]:not([data-l="ar"]){display:none!important}
+[data-l="en"]{text-align:left}[data-l="en"] .hero{text-align:center}
+</style>
+</head>
+<body><div class="wrap">
+<header><img src="img/icon.png" alt=""><b dir="ltr">Mitar<i>Lab</i></b><div class="lang" role="group" aria-label="Language / שפה / اللغة"><button type="button" data-set="he" aria-pressed="true">עברית</button><button type="button" data-set="ar" aria-pressed="false">العربية</button><button type="button" data-set="en" aria-pressed="false">English</button></div></header>
+
+<div data-l="he">
+<div class="hero">
+ <h1>מנגנים באוויר</h1>
+ <p>המצלמה הקדמית רואה את הידיים, והטלפון הופך לגיטרה, עוד, קאנון, תופים ועוד 7 כלים. בלי ציוד, בלי הרשמה – מרימים ידיים ומנגנים.</p>
+ <div class="badge">בקרוב ב-Google Play</div>
+</div>
+<div class="shots"><img src="img/01-guitar-he.jpg?v=1" alt="גיטרה: יד אחת על הצוואר בוחרת אקורד, השנייה פורטת" loading="lazy" width="540" height="960"><img src="img/02-instruments-he.jpg?v=1" alt="בוחרים כלי מתוך 11" loading="lazy" width="540" height="960"><img src="img/03-qanun-he.jpg?v=1" alt="קאנון במקאם ראסט עם רבעי טונים" loading="lazy" width="540" height="960"><img src="img/04-looper-he.jpg?v=1" alt="תחנת לופים עם 4 פדים מוארים" loading="lazy" width="540" height="960"></div>
+<div class="grid">
+ <div class="f"><span>🎸</span><b>גיטרה ומיתרים</b><p>יד אחת בוחרת אקורד, השנייה פורטת. או מותחים מיתרים חופשיים בצביטה, בכל זווית.</p></div>
+ <div class="f"><span>🪕</span><b>עוד וקאנון</b><p>צוואר בלי סריגים ומיתרים כפולים, עם מקאמים ורבעי טונים: חיג׳אז, ביאת׳י, ראסט.</p></div>
+ <div class="f"><span>🥁</span><b>תופים ופאנטם</b><p>5 פדים של מערכת תופים, ופאנטם (Handpan) עם Ding ו-8 שקעים. מכה מהירה – צליל חזק.</p></div>
+ <div class="f"><span>🎐</span><b>קלימבה ומרימבה</b><p>לשוניות מתכת וקורות עץ, פורטים ומכים בקצה האצבע.</p></div>
+ <div class="f"><span>🪗</span><b>אקורדיון</b><p>שתי הידיים הן המפוח: מרחיקים ומקרבים, והצליל נושם איתכם.</p></div>
+ <div class="f"><span>🎵</span><b>נוטמו ונבל לייזר</b><p>סינתיסייזר "פה" מצחיק שמחליקים עליו, וקרני אור שנדלקות כשמעבירים יד.</p></div>
+ <div class="f"><span>🎛</span><b>תחנת לופים</b><p>4 פדים מוארים, עוצמה, השתקה, סולו ומטרונום עם ספירה. שכבה על שכבה, גם מכלים שונים.</p></div>
+ <div class="f"><span>⏺</span><b>הקלטה ושיתוף</b><p>סרטון עם צליל, 9:16 לסטורי או 16:9 – לפי איך שמחזיקים את הטלפון.</p></div>
+ <div class="f"><span>🌙</span><b>עובד גם בתאורה קשה</b><p>האור נמדד על הידיים, והאפליקציה מכוונת את המצלמה ומאירה את התמונה כשצריך.</p></div>
+ <div class="f"><span>📶</span><b>גם בטלפון פשוט</b><p>האיכות מתכווננת לבד לפי המכשיר, ואפשר לנגן גם במגע על המסך.</p></div>
+ <div class="f"><span>🌐</span><b>עברית, ערבית ואנגלית</b><p>הממשק כולו בשלוש שפות.</p></div>
+</div>
+<p class="note">ללא הרשמה, ללא פרסומות וללא איסוף מידע. תמונת המצלמה מעובדת רק במכשיר ולא נשמרת ולא נשלחת; הקלטה נוצרת רק כשלוחצים "הקלט". MitarLab היא יוזמה פרטית של RabieMan Labs.</p>
+</div>
+<div data-l="ar">
+<div class="hero">
+ <h1>العزف في الهواء</h1>
+ <p>الكاميرا الأمامية ترى يديك، والهاتف يتحوّل إلى غيتار وعود وقانون وطبول و7 آلات أخرى. بلا معدّات وبلا تسجيل – ارفعوا أيديكم واعزفوا.</p>
+ <div class="badge">قريبًا على Google Play</div>
+</div>
+<div class="shots"><img src="img/01-guitar-ar.jpg?v=1" alt="الغيتار: يد على الزند تختار الكورد والأخرى تعزف" loading="lazy" width="540" height="960"><img src="img/02-instruments-ar.jpg?v=1" alt="اختاروا آلة من 11" loading="lazy" width="540" height="960"><img src="img/03-qanun-ar.jpg?v=1" alt="قانون بمقام الراست مع أرباع الصوت" loading="lazy" width="540" height="960"><img src="img/04-looper-ar.jpg?v=1" alt="محطة لوبات بـ4 بادات مضيئة" loading="lazy" width="540" height="960"></div>
+<div class="grid">
+ <div class="f"><span>🎸</span><b>غيتار وأوتار</b><p>يد تختار الكورد والأخرى تعزف. أو مدّوا أوتارًا حرّة بالقرص، بأي زاوية.</p></div>
+ <div class="f"><span>🪕</span><b>عود وقانون</b><p>زند بلا دساتين وأوتار مزدوجة، مع مقامات وأرباع الصوت: حجاز، بياتي، راست.</p></div>
+ <div class="f"><span>🥁</span><b>طبول وهاندبان</b><p>5 بادات لطقم طبول، وهاندبان مع دينغ و8 تجاويف. ضربة أسرع – صوت أقوى.</p></div>
+ <div class="f"><span>🎐</span><b>كاليمبا وماريمبا</b><p>ألسنة معدنية وقضبان خشبية، تعزفون عليها بطرف الإصبع.</p></div>
+ <div class="f"><span>🪗</span><b>أكورديون</b><p>اليدان هما المنفاخ: باعدوا وقرّبوا، والصوت يتنفّس معكم.</p></div>
+ <div class="f"><span>🎵</span><b>نوتامو وهارب ليزر</b><p>سينثسايزر "فم" مضحك تمرّرون عليه الإصبع، وأشعة ضوء تشتعل حين تمرّ اليد.</p></div>
+ <div class="f"><span>🎛</span><b>محطة لوبات</b><p>4 بادات مضيئة، مستوى صوت، كتم، عزف منفرد ومترونوم مع عدّ. طبقة فوق طبقة، حتى من آلات مختلفة.</p></div>
+ <div class="f"><span>⏺</span><b>تسجيل ومشاركة</b><p>فيديو مع الصوت، 9:16 للقصص أو 16:9 – حسب طريقة إمساك الهاتف.</p></div>
+ <div class="f"><span>🌙</span><b>يعمل في الإضاءة الصعبة</b><p>يُقاس الضوء على اليدين، ويضبط التطبيق الكاميرا ويُضيء الصورة عند الحاجة.</p></div>
+ <div class="f"><span>📶</span><b>حتى على هاتف بسيط</b><p>الجودة تتكيّف تلقائيًا مع الجهاز، ويمكن العزف باللمس أيضًا.</p></div>
+ <div class="f"><span>🌐</span><b>عربي وعبري وإنجليزي</b><p>الواجهة كلها بثلاث لغات.</p></div>
+</div>
+<p class="note">بدون تسجيل، بدون إعلانات وبدون جمع معلومات. صورة الكاميرا تُعالَج على الجهاز فقط ولا تُحفَظ ولا تُرسَل؛ التسجيل يحدث فقط عند الضغط على "تسجيل". MitarLab مبادرة خاصة من RabieMan Labs.</p>
+</div>
+<div data-l="en" dir="ltr">
+<div class="hero">
+ <h1>Play music in the air</h1>
+ <p>The front camera sees your hands, and your phone becomes a guitar, oud, qanun, drums and 7 more instruments. No gear, no sign-up – raise your hands and play.</p>
+ <div class="badge">Coming soon on Google Play</div>
+</div>
+<div class="shots"><img src="img/01-guitar-en.jpg?v=1" alt="Guitar: one hand on the neck picks the chord, the other strums" loading="lazy" width="540" height="960"><img src="img/02-instruments-en.jpg?v=1" alt="Choose from 11 instruments" loading="lazy" width="540" height="960"><img src="img/03-qanun-en.jpg?v=1" alt="Qanun in maqam Rast with quarter tones" loading="lazy" width="540" height="960"><img src="img/04-looper-en.jpg?v=1" alt="A loop station with 4 light-up pads" loading="lazy" width="540" height="960"></div>
+<div class="grid">
+ <div class="f"><span>🎸</span><b>Guitar & strings</b><p>One hand picks the chord, the other strums. Or pinch free strings into place at any angle.</p></div>
+ <div class="f"><span>🪕</span><b>Oud & qanun</b><p>A fretless neck and doubled strings, with maqams and quarter tones: Hijaz, Bayati, Rast.</p></div>
+ <div class="f"><span>🥁</span><b>Drums & handpan</b><p>A 5-pad drum kit, and a handpan with a Ding and 8 tone fields. Hit faster – play louder.</p></div>
+ <div class="f"><span>🎐</span><b>Kalimba & marimba</b><p>Metal tines and wooden bars, played with your fingertip.</p></div>
+ <div class="f"><span>🪗</span><b>Accordion</b><p>Your hands are the bellows: pull apart and push together, and the sound breathes with you.</p></div>
+ <div class="f"><span>🎵</span><b>Notamo & laser harp</b><p>A funny "mouth" synth you slide along, and beams of light that sound as your hand passes.</p></div>
+ <div class="f"><span>🎛</span><b>Loop station</b><p>4 light-up pads, volume, mute, solo and a metronome with count-in. Layer on layer, even across instruments.</p></div>
+ <div class="f"><span>⏺</span><b>Record & share</b><p>A video with sound, 9:16 for stories or 16:9 – the way you hold the phone.</p></div>
+ <div class="f"><span>🌙</span><b>Works in tricky light</b><p>Light is measured on your hands; the app steers the camera and brightens the picture when needed.</p></div>
+ <div class="f"><span>📶</span><b>Even on a simple phone</b><p>Quality adapts to the device by itself, and you can also play by touch.</p></div>
+ <div class="f"><span>🌐</span><b>Hebrew, Arabic & English</b><p>The whole interface in three languages.</p></div>
+</div>
+<p class="note">No sign-up, no ads, no data collection. The camera picture is processed only on your device and is never stored or sent; a recording is made only when you tap "Record". MitarLab is a private initiative by RabieMan Labs.</p>
+</div>
+
+<footer><span class="by"><img src="img/rabieman-labs.webp" alt="RabieMan Labs logo" width="40" height="40">© 2026 RabieMan Labs</span><a class="lg" href="privacy.html"><span data-l="he">מדיניות פרטיות</span><span data-l="ar">سياسة الخصوصية</span><span data-l="en">Privacy policy</span></a><a class="lg" href="terms.html"><span data-l="he">תנאי שימוש</span><span data-l="ar">شروط الاستخدام</span><span data-l="en">Terms of use</span></a><a href="https://rabieman.github.io/accessibility.html"><span data-l="he">הצהרת נגישות</span><span data-l="ar">بيان إمكانية الوصول</span><span data-l="en">Accessibility statement</span></a><span><a href="mailto:rabieman.labs+mitarlab@gmail.com">rabieman.labs+mitarlab@gmail.com</a></span></footer>
+</div>
+<script>
+(function(){
+ var root=document.documentElement,btns=document.querySelectorAll('.lang button');
+ var TITLES={he:'MitarLab · מנגנים באוויר',ar:'MitarLab · العزف في الهواء',en:'MitarLab · Play music in the air'};
+ function set(l){root.lang=l;root.dir=l==='en'?'ltr':'rtl';document.title=TITLES[l];btns.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.set===l)});
+  document.querySelectorAll('a.lg').forEach(function(a){a.href=a.getAttribute('href').split('?')[0]+'?lang='+l});try{localStorage.setItem('rl_lang',l)}catch(e){}}
+ var q=new URLSearchParams(location.search).get('lang'),h=location.hash.slice(1),saved=null;try{saved=localStorage.getItem('rl_lang')}catch(e){}
+ var nav=(navigator.language||'he').toLowerCase(),ok=function(x){return x==='he'||x==='ar'||x==='en'};
+ set(ok(q)?q:ok(h)?h:ok(saved)?saved:nav.indexOf('he')===0||nav.indexOf('iw')===0?'he':nav.indexOf('ar')===0?'ar':'en');
+ btns.forEach(function(b){b.addEventListener('click',function(){set(b.dataset.set)})});
+})();
+</script>
+</body>
+</html>

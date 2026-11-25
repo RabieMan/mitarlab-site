@@ -23,7 +23,7 @@ The public website of MitarLab. The app code lives in a private repo; this repo 
 - **קשר:** rabieman.labs+mitarlab@gmail.com
 - **בורר שפות:** שפה אחת בכל פעם, נשמרת במפתח `rl_lang` כמו באתר הבית; `?lang=he|ar|en` או `#ar` / `#en` פותחים שפה ישירות, והקישורים המשפטיים בתחתית עוברים באותה שפה.
 - **גופנים:** Heebo ו-Cairo מקומיים (`fonts/`, SIL OFL 1.1) – הדף לא פונה ל-Google Fonts.
-- **תמונת שיתוף:** `img/og.jpg` (1200×630), מתמונת הנושא בעברית של החנות (`store/feature-graphic-he.png` בריפו הפרטי). אחרי החלפה מעלים את `?v=` בתגיות ה-OG.
+- **תמונת שיתוף:** `img/og.jpg` (1200×630), נוצרת בריפו הפרטי עם `python3 tools/store_graphics.py` (`store/og-he.jpg`). אחרי החלפה מעלים את `?v=` בתגיות ה-OG.
 - **הדפים המשפטיים:** זהים לעותקים שבאפליקציה (`www/privacy.html`, `terms.html`, `licenses.html`). כל שינוי נעשה בשני המקומות, ומעדכנים את תאריך "עודכן לאחרונה".
 
 ## סטטוס · Status

@@ -2,7 +2,7 @@
 
 **MitarLab by RabieMan Labs — Play 11 instruments in the air with on-device hand tracking**
 
-האתר הציבורי של **MitarLab · מיתר לאב**, נגינה באוויר מול המצלמה הקדמית, מבית [RabieMan Labs](https://rabieman.github.io/).
+האתר הציבורי של **MitarLab · מיתר לאב**, נגינה באוויר מול המצלמה הקדמית, מבית [RabieMan Labs](https://rabiemanlabs.com/).
 הקוד של האפליקציה נמצא בריפו פרטי (`RabieMan/mitarlab-app`). כאן יש רק את מה שחייב להיות ציבורי. האתר יתפרסם ב-GitHub Pages מ-`main` אחרי שהריפו יהפוך לציבורי.
 
 The public website of MitarLab. The app code lives in a private repo; this repo holds only the public pages.
@@ -20,7 +20,7 @@ The public website of MitarLab. The app code lives in a private repo; this repo 
 
 ## תוכן · Content
 
-- **קשר:** rabieman.labs+mitarlab@gmail.com
+- **קשר:** mitarlab@rabiemanlabs.com
 - **בורר שפות:** שפה אחת בכל פעם, נשמרת במפתח `rl_lang` כמו באתר הבית; `?lang=he|ar|en` או `#ar` / `#en` פותחים שפה ישירות, והקישורים המשפטיים בתחתית עוברים באותה שפה.
 - **גופנים:** Heebo ו-Cairo מקומיים (`fonts/`, SIL OFL 1.1) – הדף לא פונה ל-Google Fonts.
 - **תמונת שיתוף:** `img/og.jpg` (1200×630), נוצרת בריפו הפרטי עם `python3 tools/store_graphics.py` (`store/og-he.jpg`). אחרי החלפה מעלים את `?v=` בתגיות ה-OG.

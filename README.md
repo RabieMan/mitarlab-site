@@ -3,7 +3,7 @@
 **MitarLab by RabieMan Labs — Play 11 instruments in the air with on-device hand tracking**
 
 האתר הציבורי של **MitarLab · מיתר לאב**, נגינה באוויר מול המצלמה הקדמית, מבית [RabieMan Labs](https://rabiemanlabs.com/).
-הקוד של האפליקציה נמצא בריפו פרטי (`RabieMan/mitarlab-app`). כאן יש רק את מה שחייב להיות ציבורי. האתר יתפרסם ב-GitHub Pages מ-`main` אחרי שהריפו יהפוך לציבורי.
+הקוד של האפליקציה נמצא בריפו פרטי (`RabieMan/mitarlab-app`). כאן יש רק את מה שחייב להיות ציבורי. האתר יתפרסם ב-GitHub Pages מ-`main` בכתובת **https://mitarlab.rabiemanlabs.com/** (קובץ `CNAME`) אחרי שהריפו יהפוך לציבורי. ה-DNS ב-Cloudflare: רשומת CNAME `mitarlab` ← `rabieman.github.io`, **בלי פרוקסי (ענן אפור)**, כי כלל כותרות האבטחה של Cloudflare (`frame-ancestors 'none'`) היה חוסם את הדפים כשהם נפתחים בתוך חלון. אין flows בריפו.
 
 The public website of MitarLab. The app code lives in a private repo; this repo holds only the public pages.
 
@@ -11,10 +11,10 @@ The public website of MitarLab. The app code lives in a private repo; this repo 
 
 | דף · Page | שפות · Languages | כתובת · URL |
 |---|---|---|
-| דף הבית · Landing | עברית · العربية · English (בורר שפות) | https://rabieman.github.io/mitarlab-site/ |
-| מדיניות פרטיות · Privacy | he · ar · en (`?lang=he\|ar\|en`) | https://rabieman.github.io/mitarlab-site/privacy.html |
-| תנאי שימוש · Terms | he · ar · en | https://rabieman.github.io/mitarlab-site/terms.html |
-| הודעות צד שלישי · Notices | he · ar · en | https://rabieman.github.io/mitarlab-site/licenses.html (הקישור נמצא בסוף דף התנאים) |
+| דף הבית · Landing | עברית · العربية · English (בורר שפות) | https://mitarlab.rabiemanlabs.com/ |
+| מדיניות פרטיות · Privacy | he · ar · en (`?lang=he\|ar\|en`) | https://mitarlab.rabiemanlabs.com/privacy.html |
+| תנאי שימוש · Terms | he · ar · en | https://mitarlab.rabiemanlabs.com/terms.html |
+| הודעות צד שלישי · Notices | he · ar · en | https://mitarlab.rabiemanlabs.com/licenses.html (הקישור נמצא בסוף דף התנאים) |
 
 הקישור למדיניות הפרטיות הוא הקישור שמוזן ב-Play Console (וב-App Store Connect).
 
@@ -28,7 +28,7 @@ The public website of MitarLab. The app code lives in a private repo; this repo 
 
 ## סטטוס · Status
 
-**בפיתוח, לפני בדיקה סגורה ולפני הגשה ל-App Store.** דף הפרטיות עודכן 1.12.2026: בלי שמות פלטפורמה ("האפליקציה המותקנת", "חנות האפליקציות"), כי אותו דף מוצג גם באייפון. הריפו פרטי כרגע. לפני ההגשה הראשונה ל-Play Console: הופכים אותו לציבורי, מפעילים Pages (`main` / root), ומעבירים את הקישורים בחלון האודות באפליקציה לכתובות האתר. מ-3.12.2026 מוצגים בדף כפתורי App Store ו-Google Play הרשמיים באפור (לא לחיצים) עם "בקרוב" מתחת לכל אחד. בהשקה הציבורית כל כפתור נהיה פעיל עם הקישור לחנות, ויתווסף סרטון פרומו.
+**בפיתוח, לפני בדיקה סגורה ולפני הגשה ל-App Store.** 5.12.2026: מעבר לדומיין `mitarlab.rabiemanlabs.com` (CNAME, תגיות השיתוף). דף הפרטיות עודכן 1.12.2026: בלי שמות פלטפורמה ("האפליקציה המותקנת", "חנות האפליקציות"), כי אותו דף מוצג גם באייפון. הריפו פרטי כרגע. לפני ההגשה הראשונה ל-Play Console: הופכים אותו לציבורי, מפעילים Pages (`main` / root), ומעבירים את הקישורים בחלון האודות באפליקציה לכתובות האתר. מ-3.12.2026 מוצגים בדף כפתורי App Store ו-Google Play הרשמיים באפור (לא לחיצים) עם "בקרוב" מתחת לכל אחד. בהשקה הציבורית כל כפתור נהיה פעיל עם הקישור לחנות, ויתווסף סרטון פרומו.
 
 ## `img/`
 

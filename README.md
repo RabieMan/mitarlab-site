@@ -18,6 +18,8 @@ The public website of MitarLab. The app code lives in a private repo; this repo 
 
 הקישור למדיניות הפרטיות הוא הקישור שמוזן ב-Play Console (וב-App Store Connect).
 
+`robots.txt` (26.12.2026) points search engines to the brand sitemap at https://rabiemanlabs.com/sitemap.xml, where this site is listed; the landing page carries a `canonical` link to its own address.
+
 ## תוכן · Content
 
 - **קשר:** mitarlab@rabiemanlabs.com

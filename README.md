@@ -40,3 +40,5 @@ The public website of MitarLab. The app code lives in a private repo; this repo 
 ---
 
 © 2026 RabieMan Labs
+
+- 30.12.2026 (Search Console): `licenses.html` מסומן `noindex` (נשאר נגיש ומקושר, לא מופיע בחיפוש); לכל דף `canonical` לכתובת שלו בלי `?lang=`, כך שגרסאות השפה נספרות כדף אחד.
